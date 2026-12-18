@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hey all, I'm NoraGray39705 🔧
 
-<!--
-**NoraGray39705/NoraGray39705** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Make it work, make it right, make it fast. iOS developer.
 
-Here are some ideas to get you started:
+Hey all, I'm a frontend engineer. Reading about CS history. Never far from robotics. Speaks Hebrew. 🍃
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Off the clock:** I keep a notebook of error messages.
+
+**Off-screen:** Never far from piano. Trying to keep the plants alive.
+
+**Currently:** Exploring distributed systems; Learning Rust and Zig; Around Salt Lake City.
+
+**Languages:** Speaks Hebrew & Turkish
+
+Thanks for reading — feel free to look around.
